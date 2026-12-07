@@ -1,0 +1,839 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram name="TDD-BDD-SDD" id="H4T69fQmuezXOQjh6EaJ">
+    <mxGraphModel dx="2711" dy="1479" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1f2937;fontColor=#ffffff;strokeColor=#111827;fontSize=18;" value="&lt;b&gt;TDD → BDD → SDD&lt;/b&gt;&lt;br&gt;&lt;i&gt;¿quién traduce la intención en código?&lt;/i&gt;" vertex="1">
+          <mxGeometry height="140" width="340" x="1480" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=26;" value="&lt;b&gt;Lectura 1: TDD → BDD → SDD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="1500" x="900" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#555555;" value="Charla y taller de Layne Granados Mogollón (SHIFT) · 25 años hablándole a la máquina, ahora por fin nos entiende" vertex="1">
+          <mxGeometry height="30" width="1500" x="900" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#757575;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Idea central&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1060" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-5" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#757575;" target="Xd6rBz87aR7_OK5UMx5s-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#757575;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;i&gt;No cambió lo que queremos verificar. Cambió quién traduce.&lt;/i&gt;" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-7" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#757575;" target="Xd6rBz87aR7_OK5UMx5s-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#757575;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="25 años hablándole a la máquina: ahora por fin nos entiende" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-9" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#757575;" target="Xd6rBz87aR7_OK5UMx5s-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#757575;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;TDD:&lt;/b&gt; tú traduces, en código" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-11" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#757575;" target="Xd6rBz87aR7_OK5UMx5s-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#757575;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;BDD:&lt;/b&gt; tú traduces, en prosa, para un parser exigente" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-13" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#757575;" target="Xd6rBz87aR7_OK5UMx5s-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#757575;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;SDD:&lt;/b&gt; tú escribes en prosa y un agente traduce" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="596" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-15" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#757575;" target="Xd6rBz87aR7_OK5UMx5s-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;TDD · 2000&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1060" y="757" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-17" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#82b366;" target="Xd6rBz87aR7_OK5UMx5s-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Una función, un test" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-19" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="Xd6rBz87aR7_OK5UMx5s-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Ej.: &lt;code&gt;assert(esValida(6) === false)&lt;/code&gt;" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="742" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-21" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="Xd6rBz87aR7_OK5UMx5s-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Hablas en código" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-23" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="Xd6rBz87aR7_OK5UMx5s-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="La máquina ejecuta literal, ni una regla más" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-25" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="Xd6rBz87aR7_OK5UMx5s-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;BDD · 2003&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1060" y="1011" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-27" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#6c8ebf;" target="Xd6rBz87aR7_OK5UMx5s-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Given / When / Then (Gherkin)" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="942" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-29" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-26" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="Xd6rBz87aR7_OK5UMx5s-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Ej.: Given calificación 6 · When se envía · Then se rechaza" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="996" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-31" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-26" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="Xd6rBz87aR7_OK5UMx5s-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Casi lenguaje natural, pero Gherkin es un parser rígido" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-33" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-26" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="Xd6rBz87aR7_OK5UMx5s-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Sigues siendo tú quien traduce a Given/When/Then" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1104" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-35" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-26" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="Xd6rBz87aR7_OK5UMx5s-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;SDD · 2025&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1060" y="1292" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-37" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#9673a6;" target="Xd6rBz87aR7_OK5UMx5s-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="El spec es el contrato; el código, casi compilado" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1196" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-39" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-36" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="Xd6rBz87aR7_OK5UMx5s-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Ej.: spec.md → calificación obligatoria, entero de 1 a 5" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-41" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-36" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="Xd6rBz87aR7_OK5UMx5s-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Un agente lee la intención, decide cómo validarla y escribe código y tests" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1304" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-43" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-36" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="Xd6rBz87aR7_OK5UMx5s-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Tú revisas el resultado, no la sintaxis" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1358" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-45" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-36" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="Xd6rBz87aR7_OK5UMx5s-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Spec Kit (2025); la idea existe desde los años 60" vertex="1">
+          <mxGeometry height="46" width="580" x="420" y="1412" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-47" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-36" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="Xd6rBz87aR7_OK5UMx5s-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;El taller&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1940" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-49" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#d6b656;" target="Xd6rBz87aR7_OK5UMx5s-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="App de registro de asistentes + feedback anónimo" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-51" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-48" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="Xd6rBz87aR7_OK5UMx5s-50" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Persistencia: una fila por registro en archivos CSV" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="453" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-53" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-48" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="Xd6rBz87aR7_OK5UMx5s-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Sí:&lt;/b&gt; registro, feedback 1-5 con comentario, panel con total y promedio" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="507" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-55" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-48" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="Xd6rBz87aR7_OK5UMx5s-54" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;No:&lt;/b&gt; login, edición o borrado, gráficos, exportar" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="561" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-57" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-48" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="Xd6rBz87aR7_OK5UMx5s-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Requisitos: Node, Git, Python + uv, un agente (Copilot, Claude Code…)" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-59" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-48" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="Xd6rBz87aR7_OK5UMx5s-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Spec Kit · 7 pasos&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1940" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-61" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-60" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;1 Constitución:&lt;/b&gt; reglas que la IA no puede romper" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="707" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-63" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-62" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;2 Especificación:&lt;/b&gt; qué y por qué, sin código" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="761" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-65" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-64" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;3 Clarify:&lt;/b&gt; la IA pregunta lo que faltó decidir" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-67" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;4 Plan:&lt;/b&gt; cómo se construye técnicamente" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-69" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-68" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;5 Tareas:&lt;/b&gt; pasos pequeños, marca los paralelos" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="923" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-71" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-70" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;6 Analyze:&lt;/b&gt; revisa que nada se contradiga (no modifica)" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="977" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-73" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-72" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;7 Implement:&lt;/b&gt; la IA construye la app" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1031" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-75" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-74" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7b1fa2;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Un commit por etapa para comparar con git diff" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-77" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-60" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#7b1fa2;" target="Xd6rBz87aR7_OK5UMx5s-76" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-78" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#43a047;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Para cerrar&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1940" y="1273" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-79" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#43a047;" target="Xd6rBz87aR7_OK5UMx5s-78" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#43a047;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Si algo sale raro: &lt;b&gt;arregla el spec, no el código&lt;/b&gt;" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1177" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-81" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-78" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#43a047;" target="Xd6rBz87aR7_OK5UMx5s-80" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#43a047;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Un cambio en el spec actualizó 7 archivos (ejercicio 7)" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1231" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-83" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-78" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#43a047;" target="Xd6rBz87aR7_OK5UMx5s-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#43a047;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="El test sigue siendo tu red de seguridad" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-85" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-78" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#43a047;" target="Xd6rBz87aR7_OK5UMx5s-84" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#43a047;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="El spec es tu contrato de intención" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1339" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-87" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-78" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#43a047;" target="Xd6rBz87aR7_OK5UMx5s-86" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#43a047;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="La IA es un traductor falible: revísala" vertex="1">
+          <mxGeometry height="46" width="580" x="2300" y="1393" as="geometry" />
+        </mxCell>
+        <mxCell id="Xd6rBz87aR7_OK5UMx5s-89" edge="1" parent="1" source="Xd6rBz87aR7_OK5UMx5s-78" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#43a047;" target="Xd6rBz87aR7_OK5UMx5s-88" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ybzoMn96J_Tmrp6xLYLc" name="AI-DLC">
+    <mxGraphModel dx="3323" dy="1813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1f2937;fontColor=#ffffff;strokeColor=#111827;fontSize=18;" value="&lt;b&gt;AI-DLC&lt;/b&gt;&lt;br&gt;AI-Driven Development Lifecycle" vertex="1">
+          <mxGeometry height="140" width="340" x="1310" y="1122" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=26;" value="&lt;b&gt;Lectura 2: AI-DLC · AI-Driven Development Lifecycle&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="1500" x="730" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#555555;" value="Blog de AWS (introducción) + paper &lt;i&gt;AI-DLC Method Definition&lt;/i&gt; · Raja SP, Amazon Web Services" vertex="1">
+          <mxGeometry height="30" width="1500" x="730" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Problema y contexto&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="890" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-5" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#b85450;" target="BqAw6bzi6sOXb8zhagZG-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="IA asistida (tareas sueltas) e IA autónoma (sin humanos): resultados pobres" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-7" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#b85450;" target="BqAw6bzi6sOXb8zhagZG-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Era &lt;b&gt;AI-Assisted&lt;/b&gt; → era &lt;b&gt;AI-Driven&lt;/b&gt;: la IA orquesta el proceso" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-9" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#b85450;" target="BqAw6bzi6sOXb8zhagZG-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="SDLC y Scrum: ciclos largos, roles rígidos, mucho tiempo en reuniones" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-11" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#b85450;" target="BqAw6bzi6sOXb8zhagZG-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Pegarle IA a lo de siempre limita su potencial → hay que reimaginar" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="572" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-13" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#b85450;" target="BqAw6bzi6sOXb8zhagZG-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Fuera de alcance: sistemas simples → low-code / no-code" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-15" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#b85450;" target="BqAw6bzi6sOXb8zhagZG-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;¿Qué es AI-DLC?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="890" y="814" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-17" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#d79b00;" target="BqAw6bzi6sOXb8zhagZG-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="La IA como colaboradora central en todo el ciclo de vida" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-19" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="BqAw6bzi6sOXb8zhagZG-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Dimensión 1:&lt;/b&gt; la IA ejecuta con supervisión humana" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-21" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="BqAw6bzi6sOXb8zhagZG-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Dimensión 2:&lt;/b&gt; colaboración dinámica del equipo en tiempo real" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-23" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="BqAw6bzi6sOXb8zhagZG-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Modelo: la IA planifica → pregunta → el humano valida → la IA implementa" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-25" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="BqAw6bzi6sOXb8zhagZG-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Analogía Google Maps: el humano fija el destino, la IA traza la ruta" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="934" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-27" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-16" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="BqAw6bzi6sOXb8zhagZG-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6d0de;strokeColor=#996185;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Los 10 principios&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="890" y="1257" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-29" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;1&lt;/b&gt; Reimaginar, no adaptar" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1026" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-31" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;2&lt;/b&gt; Invertir la conversación: la IA inicia, el humano aprueba" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-33" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;3&lt;/b&gt; Diseño en el núcleo: variantes DDD, BDD o TDD (el paper usa DDD)" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1134" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-35" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;4&lt;/b&gt; Alinearse con la IA actual: el dev conserva la responsabilidad" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1188" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-37" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;5&lt;/b&gt; Para sistemas complejos y organizaciones reguladas" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1242" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-39" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;6&lt;/b&gt; Conservar user stories y Risk Register" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1296" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-41" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;7&lt;/b&gt; Transición por familiaridad: Sprint → Bolt" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-43" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;8&lt;/b&gt; Menos silos; PO y devs siguen siendo clave" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1404" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-45" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;9&lt;/b&gt; Menos etapas, más flujo (validación = &#39;loss function&#39;)" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1458" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-47" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#996185;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;10&lt;/b&gt; Sin flujos rígidos: Plan Nivel 1 → Nivel 2…" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1512" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-49" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#996185;" target="BqAw6bzi6sOXb8zhagZG-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Artefactos y vocabulario&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="890" y="1754" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-51" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-50" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Intent:&lt;/b&gt; propósito de alto nivel (negocio, feature o técnico)" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1604" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-53" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Unit of Work:&lt;/b&gt; bloque cohesivo y desacoplado (reemplaza a la épica)" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1658" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-55" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-54" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Bolt:&lt;/b&gt; ciclo de horas o días (reemplaza al sprint), en paralelo o en serie" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1712" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-57" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Domain Design:&lt;/b&gt; entidades, agregados, value objects, eventos" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1766" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-59" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Logical Design:&lt;/b&gt; NFR + patrones (CQRS, Circuit Breaker) + ADRs" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-61" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-60" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Código y tests&lt;/b&gt; generados y ejecutados por la IA" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1874" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-63" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-62" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Deployment Units:&lt;/b&gt; contenedores, Lambda, Helm, Terraform/CFN" vertex="1">
+          <mxGeometry height="46" width="580" x="250" y="1928" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-65" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-50" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="BqAw6bzi6sOXb8zhagZG-64" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Fases y rituales&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1770" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-67" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Inception:&lt;/b&gt; intención → user stories y Units con &lt;i&gt;Mob Elaboration&lt;/i&gt;" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-69" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-66" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-68" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Salidas: PRFAQ, user stories, NFR, riesgos, métricas, bolts sugeridos" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-71" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-66" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-70" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Construction:&lt;/b&gt; dominio → diseño lógico → código → tests" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-73" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-66" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-72" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Rituales: &lt;i&gt;Mob Construction&lt;/i&gt; (Mob Programming + Mob Testing)" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="634" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-75" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-66" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-74" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Operations:&lt;/b&gt; IaC, despliegue, observabilidad e incidentes" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-77" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-66" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-76" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-78" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Contexto persistente: todo queda guardado en el repo" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="742" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-79" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-66" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="BqAw6bzi6sOXb8zhagZG-78" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36648b;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Workflow (9 pasos)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1770" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-81" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#36648b;" target="BqAw6bzi6sOXb8zhagZG-80" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#36648b;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Inception:&lt;/b&gt; 1 Contexto del código · 2 Intent → user stories · 3 Planear units" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="834" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-83" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-80" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#36648b;" target="BqAw6bzi6sOXb8zhagZG-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#36648b;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Construction:&lt;/b&gt; 4 Dominio, código y test · 5 Resolver NFR" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="888" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-85" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-80" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#36648b;" target="BqAw6bzi6sOXb8zhagZG-84" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#36648b;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="6 Arquitectura de despliegue, código y test · 7 Generar IaC y test" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="942" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-87" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-80" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#36648b;" target="BqAw6bzi6sOXb8zhagZG-86" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#36648b;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Operations:&lt;/b&gt; 8 Desplegar en producción · 9 Monitorear e incidentes" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="996" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-89" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-80" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#36648b;" target="BqAw6bzi6sOXb8zhagZG-88" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#36648b;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Cada paso enriquece el contexto del siguiente (&#39;context memory&#39;)" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-91" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-80" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#36648b;" target="BqAw6bzi6sOXb8zhagZG-90" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d0f0ef;strokeColor=#2a9d8f;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Roles y escenarios&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1770" y="1211" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-93" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#2a9d8f;" target="BqAw6bzi6sOXb8zhagZG-92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-94" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2a9d8f;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Roles:&lt;/b&gt; Product Owner, desarrolladores, QA y la IA" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1142" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-95" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-92" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#2a9d8f;" target="BqAw6bzi6sOXb8zhagZG-94" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-96" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2a9d8f;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Greenfield:&lt;/b&gt; ej. motor de recomendaciones para venta cruzada" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1196" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-97" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-92" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#2a9d8f;" target="BqAw6bzi6sOXb8zhagZG-96" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-98" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2a9d8f;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Brownfield:&lt;/b&gt; la IA convierte el código en modelos estáticos y dinámicos" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-99" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-92" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#2a9d8f;" target="BqAw6bzi6sOXb8zhagZG-98" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2a9d8f;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Brownfield: Inception y Operations iguales que en greenfield" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1304" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-101" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-92" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#2a9d8f;" target="BqAw6bzi6sOXb8zhagZG-100" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Beneficios&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1770" y="1492" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-103" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#82b366;" target="BqAw6bzi6sOXb8zhagZG-102" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Velocidad:&lt;/b&gt; tareas de semanas en horas o días" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1396" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-105" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-102" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="BqAw6bzi6sOXb8zhagZG-104" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Innovación:&lt;/b&gt; más tiempo para soluciones creativas" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-107" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-102" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="BqAw6bzi6sOXb8zhagZG-106" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Calidad:&lt;/b&gt; estándares de la organización + suites de pruebas" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1504" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-109" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-102" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="BqAw6bzi6sOXb8zhagZG-108" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Respuesta al mercado:&lt;/b&gt; adaptación rápida" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1558" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-111" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-102" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="BqAw6bzi6sOXb8zhagZG-110" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-112" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;Experiencia dev:&lt;/b&gt; menos tareas repetitivas, más contexto" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1612" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-113" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-102" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="BqAw6bzi6sOXb8zhagZG-112" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-114" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4d6;strokeColor=#c55a11;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Adopción&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1770" y="1773" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-115" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#c55a11;" target="BqAw6bzi6sOXb8zhagZG-114" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-116" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c55a11;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Aprender practicando los rituales (AI-DLC Unicorn Gym)" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1704" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-117" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-114" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#c55a11;" target="BqAw6bzi6sOXb8zhagZG-116" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-118" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c55a11;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Integrarlo a las herramientas de Developer Experience" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1758" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-119" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-114" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#c55a11;" target="BqAw6bzi6sOXb8zhagZG-118" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-120" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c55a11;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Anexo A: la IA escribe un plan .md con checkboxes y espera aprobación" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1812" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-121" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-114" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#c55a11;" target="BqAw6bzi6sOXb8zhagZG-120" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-122" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c55a11;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Para empezar: reglas de Amazon Q Developer y workflows de Kiro" vertex="1">
+          <mxGeometry height="46" width="580" x="2130" y="1866" as="geometry" />
+        </mxCell>
+        <mxCell id="BqAw6bzi6sOXb8zhagZG-123" edge="1" parent="1" source="BqAw6bzi6sOXb8zhagZG-114" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#c55a11;" target="BqAw6bzi6sOXb8zhagZG-122" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="yatTMvtcNUXai6c3J5UV" name="Cuándo usar cuál">
+    <mxGraphModel dx="2395" dy="1307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1f2937;fontColor=#ffffff;strokeColor=#111827;fontSize=18;" value="&lt;b&gt;¿Cuándo usar cada una?&lt;/b&gt;&lt;br&gt;TDD · BDD · SDD · AI-DLC" vertex="1">
+          <mxGeometry height="140" width="340" x="1510" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=26;" value="&lt;b&gt;¿Cuándo usaría una u otra alternativa?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="1500" x="930" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#555555;" value="Conclusión a partir de las lecturas" vertex="1">
+          <mxGeometry height="30" width="1500" x="930" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;TDD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1090" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-5" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#82b366;" target="AMWmXzlaDt9uAFPjJy4b-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Reglas puntuales que deben ser exactas (ej.: calificación entre 1 y 5)" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-7" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="AMWmXzlaDt9uAFPjJy4b-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Cuando necesitas una red de seguridad automática" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-9" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="AMWmXzlaDt9uAFPjJy4b-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Funciona con o sin IA: el test valida lo que genere el agente" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-11" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-4" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#82b366;" target="AMWmXzlaDt9uAFPjJy4b-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;BDD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1090" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-13" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#6c8ebf;" target="AMWmXzlaDt9uAFPjJy4b-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Comportamiento que negocio y QA deben leer y aprobar" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-15" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-12" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="AMWmXzlaDt9uAFPjJy4b-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Criterios de aceptación como escenarios Given/When/Then" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-17" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-12" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="AMWmXzlaDt9uAFPjJy4b-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Cuando hay riesgo de malentendidos en los requisitos" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-19" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-12" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#6c8ebf;" target="AMWmXzlaDt9uAFPjJy4b-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;SDD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1090" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-21" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#9673a6;" target="AMWmXzlaDt9uAFPjJy4b-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Una feature construida con un agente de IA" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-23" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-20" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="AMWmXzlaDt9uAFPjJy4b-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Una persona o un equipo pequeño, con Spec Kit" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-25" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-20" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="AMWmXzlaDt9uAFPjJy4b-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=right;spacingLeft=10;spacingRight=10;arcSize=20;" value="Cuando quieres corregir el spec, no el código" vertex="1">
+          <mxGeometry height="46" width="580" x="450" y="966" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-27" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-20" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#9673a6;" target="AMWmXzlaDt9uAFPjJy4b-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;AI-DLC&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1970" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-29" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#d79b00;" target="AMWmXzlaDt9uAFPjJy4b-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Sistemas complejos, con muchos trade-offs" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-31" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="AMWmXzlaDt9uAFPjJy4b-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Varios equipos u organizaciones grandes o reguladas" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-33" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="AMWmXzlaDt9uAFPjJy4b-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="IA en todo el ciclo: Inception, Construction y Operations" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-35" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="AMWmXzlaDt9uAFPjJy4b-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Brownfield: primero modela el código existente" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-37" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-28" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d79b00;" target="AMWmXzlaDt9uAFPjJy4b-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Low-code / no-code&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1970" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-39" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#666666;" target="AMWmXzlaDt9uAFPjJy4b-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Sistemas simples, casi sin trade-offs" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="604" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-41" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-38" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="AMWmXzlaDt9uAFPjJy4b-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Hechos por personas que no programan" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-43" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-38" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="AMWmXzlaDt9uAFPjJy4b-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="El paper los deja fuera de AI-DLC" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-45" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-38" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#666666;" target="AMWmXzlaDt9uAFPjJy4b-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=15;arcSize=30;" value="&lt;b&gt;Cómo se combinan&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1970" y="927" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-47" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-1" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=3;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="&lt;b&gt;No compiten: se apilan&lt;/b&gt;" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-49" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-46" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="TDD, BDD y SDD cambian &lt;i&gt;quién traduce&lt;/i&gt; la intención" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-51" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-46" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-50" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="AI-DLC organiza el &lt;i&gt;ciclo de vida&lt;/i&gt; del equipo" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-53" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-46" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="AI-DLC tiene variantes DDD, BDD o TDD (principio 3)" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="966" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-55" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-46" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-54" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="SDD dentro de AI-DLC: la IA propone un plan y el humano lo aprueba" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-57" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-46" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;spacingRight=10;arcSize=20;" value="Proyecto pequeño → SDD + TDD · Empresa → AI-DLC" vertex="1">
+          <mxGeometry height="46" width="580" x="2330" y="1074" as="geometry" />
+        </mxCell>
+        <mxCell id="AMWmXzlaDt9uAFPjJy4b-59" edge="1" parent="1" source="AMWmXzlaDt9uAFPjJy4b-46" style="edgeStyle=entityRelationEdgeStyle;curved=1;endArrow=none;html=1;strokeWidth=1.5;strokeColor=#d6b656;" target="AMWmXzlaDt9uAFPjJy4b-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
